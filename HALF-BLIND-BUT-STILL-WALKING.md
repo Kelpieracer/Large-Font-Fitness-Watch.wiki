@@ -43,6 +43,7 @@ And has **everything you need**, it even has **heart rate zone control** which i
 **Battery level**
 * Battery level is indicated as % of full charge. 
   * As Ionic needs to be recharged regularly, clear battery indication is absolutely needed.
+* When battery level drops below 50%, color changes to yellow. Red color indicates less than 25% of charge.
 
 ![Morning - no activity yet](https://github.com/Kelpieracer/HalfBlindButStillWalking/blob/master/BlindButStillWalking-screenshot%20(1).png)
 
