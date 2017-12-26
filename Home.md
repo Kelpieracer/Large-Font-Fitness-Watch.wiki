@@ -65,6 +65,8 @@ And has **everything you need**, it even has **heart rate zone control** which i
 * If your heart rate is very low, i.e. you are not moment at all, then the Ionic watch will not vibrate, as this indicates you are doing something else. 
 * If still out of zone, the Ionic watch will vibrate again each 20 seconds, until either your heart rate reaches the target zone, or you decide to switch off the heart rate control.
 
+**Note:** You should set all the _auto-exercise recognition_ features _OFF_ in the Fitbit Iconic settings, if you use the heart rate control.
+
 **Battery level**
 * Battery level is indicated as % of full charge. 
   * As Ionic needs to be recharged regularly, clear battery indication is absolutely needed.
