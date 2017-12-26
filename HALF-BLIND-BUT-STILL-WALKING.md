@@ -4,13 +4,14 @@ Clock face for [Fitbit Ionic](fitbit.com)
 
 --> Large fonts, but all essential information
 
+![Goal reached](https://github.com/Kelpieracer/HalfBlindButStillWalking/blob/master/BlindButStillWalking-screenshot.png?raw=true)
 I am 51 years old, and my far sight is perfect, but for reading I need glasses. I am not wearing my glasses in sports or walking, and therefore I am not able to see small details in a wrist watch. All the [other available clock faces](https://www.google.fi/search?q=fitbit+ionic+clock+faces&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjDxsrzwKfYAhVLCpoKHQ6rD7AQ_AUICigB&biw=1706&bih=873) with large font do still have either some essential info in small font, or then missing completely.
 
 However, this clock face is **very easy to read** without glasses, even when jogging.
 
 And has **everything you need**, it even has **heart rate zone control** which is very simple to use!
+![Clock face elements](https://github.com/Kelpieracer/HalfBlindButStillWalking/blob/master/Elements.png)
 
-![Goal reached](https://github.com/Kelpieracer/HalfBlindButStillWalking/blob/master/BlindButStillWalking-screenshot.png?raw=true)
 ![Fitbit Ionic](https://github.com/Kelpieracer/HalfBlindButStillWalking/blob/master/Ionic_.jpg?raw=true)
 ### Features
 **Time**
