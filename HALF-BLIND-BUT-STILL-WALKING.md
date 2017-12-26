@@ -1,4 +1,4 @@
-Clock face for [Fitbit Ionic](fitbit.com) - Fitness tracker and a smartwatch.
+Clock face for [Fitbit Ionic](https://www.fitbit.com/ionic) - Fitness tracker and a smartwatch.
 
 **For those of us who need spectacles for reading.**
 
