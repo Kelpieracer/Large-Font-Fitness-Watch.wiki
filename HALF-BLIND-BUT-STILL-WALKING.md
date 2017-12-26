@@ -1,4 +1,4 @@
-Clock face for [Fitbit Ionic](fitbit.com)
+Clock face for [Fitbit Ionic](fitbit.com) - Fitness tracker and a smartwatch.
 
 **For those of us who need spectacles for reading.**
 
@@ -30,7 +30,9 @@ And has **everything you need**, it even has **heart rate zone control** which i
 
 **Heart Rate**
 * Current heart rate
-* Heart rate zone is indicated 
+* Current heart rate zone is indicated by colors:
+  * No activity - grey
+
 
 
 ![Morning - no activity yet](https://github.com/Kelpieracer/HalfBlindButStillWalking/blob/master/BlindButStillWalking-screenshot%20(1).png)
