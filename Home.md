@@ -1,3 +1,5 @@
+# HALF BLIND BUT STILL WALKING
+
 Clock face for [Fitbit Ionic](https://www.fitbit.com/ionic) - Fitness tracker and smartwatch.
 
 **For those of us who need spectacles for reading.**
