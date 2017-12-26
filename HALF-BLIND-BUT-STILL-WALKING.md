@@ -32,8 +32,17 @@ And has **everything you need**, it even has **heart rate zone control** which i
 * Current heart rate
 * Current heart rate zone is indicated by colors:
   * No activity - grey
+    * Your heart rate is below 50% of maximum, your heart rate may still be elevated but not enough to be considered exercise.
+  * Fat burn - green
+    * Your heart rate is 50 to 69% of maximum, is the low-to-medium intensity exercise zone and may be a good place to start for those new to exercise. It’s called the fat burn zone because a higher percentage of calories are burned from fat, but the total calorie burn rate is lower.
+  * Cardio - yellow
+    * Your heart rate is 70 to 84% of maximum, is the medium-to-high intensity exercise zone. In this zone, you're pushing yourself but not straining. For most people, this is the exercise zone to target.
+  * Peak - red
+    * Your heart rate is greater than 85% of maximum, is the high-intensity exercise zone. The peak zone is for short intense sessions that improve performance and speed.
 
-
+**Battery level**
+* Battery level is indicated as % of full charge. 
+  * As Ionic needs to be recharged regularly, clear battery indication is absolutely needed.
 
 ![Morning - no activity yet](https://github.com/Kelpieracer/HalfBlindButStillWalking/blob/master/BlindButStillWalking-screenshot%20(1).png)
 
