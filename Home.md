@@ -1,9 +1,16 @@
 # HALF BLIND BUT STILL WALKING
-Clockface for Fibit Ionic
+Clock face for Fibit Ionic
+
 **For those of us who need spectacles for reading.**
-**Large fonts, but all essential information**
+
+--> Large fonts, but all essential information
 
 ![Goal reached](https://github.com/Kelpieracer/HalfBlindButStillWalking/blob/master/BlindButStillWalking-screenshot.png?raw=true)
+### Features
+**Time**
+* Current time with huge font
+* Day of week and month, but smaller font
+
 
 
 ![Morning - no activity yet](https://github.com/Kelpieracer/HalfBlindButStillWalking/blob/master/BlindButStillWalking-screenshot%20(1).png)
