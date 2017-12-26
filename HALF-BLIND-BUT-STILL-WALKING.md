@@ -61,6 +61,7 @@ And has **everything you need**, it even has **heart rate zone control** which i
 * If your heart rate is lower than your target zone, the Ionic watch will vibrate five (5) times quickly.
 * If your heart rate is higher than your target zone, the Ionic watch will vibrate three (3) times slowly.
 * If your heart rate is very low, i.e. you are not moment at all, then the Ionic watch will not vibrate, as this indicates you are doing something else. 
+* If still out of zone, the Ionic watch will vibrate again each 20 seconds, until either your heart rate reaches the target zone, or you decide to switch off the heart rate control.
 
 **Battery level**
 * Battery level is indicated as % of full charge. 
