@@ -67,20 +67,12 @@ And has **everything you need**, it even has **heart rate zone control** which i
   * As Ionic needs to be recharged regularly, clear battery indication is absolutely needed.
 * When battery level drops below 50%, color changes to yellow. Red color indicates less than 25% of charge.
 
-![Morning - no activity yet](https://github.com/Kelpieracer/HalfBlindButStillWalking/blob/master/BlindButStillWalking-screenshot%20(1).png)
+![Custom heart rate zone](https://github.com/Kelpieracer/HalfBlindButStillWalking/blob/master/BlindButStillWalking-screenshot.png?raw=true)_When your activity goal has been reached, it is indicated by green color_
 
-// --- Clockface for Fitbit Ionic
-// --- HALF BLIND BUT STILL WALKING
-// ---
-// --- For those of us who need spectacles for reading: large fonts, essential info
-// --- 
-// --- Shows current time, and of cours day of week and month
-// --- Shows activity of today: steps, calories, distance and duration, and indicates achievements with colors
-// --- Shows heart rate and indicates heart rate zone with colors
-// --- Shows battery level, indicates low battery with colors
-// --- Indicates heart rate with colors
-// --- Controls heart rate: alerts if heart rate is out of the zone you chose
-// ---
-// --- Developed by Kelpieracer during Christmas 2017
-// --- https://github.com/Kelpieracer/HalfBlindButStillWalking
-// --- MIT license
+![Custom heart rate zone](https://github.com/Kelpieracer/HalfBlindButStillWalking/blob/master/HalfBlindButStillWalking-screenshot%20(1).png?raw=true)_Cardio heart rate zone is indicated by blue border around the heart rate indicator_
+
+![Custom heart rate zone](https://github.com/Kelpieracer/HalfBlindButStillWalking/blob/master/HalfBlindButStillWalking-screenshot%20(3).png?raw=true)_Peak heart rate zone is indicated by red border around the heart rate indicator_
+
+![Custom heart rate zone](https://github.com/Kelpieracer/HalfBlindButStillWalking/blob/master/HalfBlindButStillWalking-screenshot%20(4).png?raw=true)_Custom heart rate zone is indicated by blue border around the heart rate indicator_
+
+![Morning - no activity yet](https://github.com/Kelpieracer/HalfBlindButStillWalking/blob/master/BlindButStillWalking-screenshot%20(1).png)_Morning - no activity yet_
