@@ -1,4 +1,3 @@
-# HALF BLIND BUT STILL WALKING
 Clock face for Fibit Ionic
 
 **For those of us who need spectacles for reading.**
