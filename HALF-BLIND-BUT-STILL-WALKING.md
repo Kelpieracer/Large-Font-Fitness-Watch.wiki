@@ -67,13 +67,21 @@ And has **everything you need**, it even has **heart rate zone control** which i
   * As Ionic needs to be recharged regularly, clear battery indication is absolutely needed.
 * When battery level drops below 50%, color changes to yellow. Red color indicates less than 25% of charge.
 
+<img src="https://github.com/Kelpieracer/HalfBlindButStillWalking/blob/master/BlindButStillWalking-screenshot%20(1).png" alt="" height="120">
+
+_Morning ... no activity yet_
+
 <img src="https://github.com/Kelpieracer/HalfBlindButStillWalking/blob/master/BlindButStillWalking-screenshot.png?raw=true" alt="" height="120">
 
 _When your activity goal has been reached, it is indicated by green color_
 
+<img src="https://github.com/Kelpieracer/HalfBlindButStillWalking/blob/master/HalfBlindButStillWalking-screenshot.png?raw=true" alt="" height="120">
+
+_Fat burn heart rate zone is indicated by yellow border around the heart rate indicator_
+
 <img src="https://github.com/Kelpieracer/HalfBlindButStillWalking/blob/master/HalfBlindButStillWalking-screenshot%20(1).png?raw=true" alt="" height="120">
 
-_Cardio heart rate zone is indicated by blue border around the heart rate indicator_
+_Cardio heart rate zone is indicated by yellow border around the heart rate indicator_
 
 <img src="https://github.com/Kelpieracer/HalfBlindButStillWalking/blob/master/HalfBlindButStillWalking-screenshot%20(3).png?raw=true" alt="" height="120">
 
@@ -83,6 +91,3 @@ _Peak heart rate zone is indicated by red border around the heart rate indicator
 
 _Custom heart rate zone is indicated by blue border around the heart rate indicator_
 
-<img src="https://github.com/Kelpieracer/HalfBlindButStillWalking/blob/master/BlindButStillWalking-screenshot%20(1).png" alt="" height="120">
-
-_Morning ... no activity yet_
