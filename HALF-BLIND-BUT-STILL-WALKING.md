@@ -4,6 +4,11 @@ Clock face for Fibit Ionic
 
 --> Large fonts, but all essential information
 
+I am 51 years old, and my far sight is perfect, but for reading I need glasses. I am not wearing my glasses in sports or walking, and therefore I am not able to see small details in a wrist watch. 
+
+However, this clock face is very easy to read, without glasses, even when jogging.
+And it even has **heart rate zone control** - very simple to use!
+
 ![Goal reached](https://github.com/Kelpieracer/HalfBlindButStillWalking/blob/master/BlindButStillWalking-screenshot.png?raw=true)
 ### Features
 **Time**
@@ -22,6 +27,8 @@ Clock face for Fibit Ionic
 
 **Heart Rate**
 * Current heart rate
+* Heart rate zone is indicated 
+
 
 ![Morning - no activity yet](https://github.com/Kelpieracer/HalfBlindButStillWalking/blob/master/BlindButStillWalking-screenshot%20(1).png)
 
