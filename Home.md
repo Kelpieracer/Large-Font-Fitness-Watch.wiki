@@ -11,7 +11,18 @@ Clock face for Fibit Ionic
 * Current time with huge font
 * Day of week and month, but smaller font
 
+**Activity**
+1. Steps
+2. Calories
+3. Distance
+4. Duration
+* Change the displayed activity by touching it
+* Red color indicates you are not even close to your goal
+* When you are approaching your goal, having reached 70%, your achievement is shown in yellow
+* When you have reached your goal, color changes to green
 
+**Heart Rate**
+* Current heart rate
 
 ![Morning - no activity yet](https://github.com/Kelpieracer/HalfBlindButStillWalking/blob/master/BlindButStillWalking-screenshot%20(1).png)
 
