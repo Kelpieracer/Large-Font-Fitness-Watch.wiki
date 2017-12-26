@@ -1,4 +1,4 @@
-Clock face for [Fitbit Ionic](https://www.fitbit.com/ionic) - Fitness tracker and a smartwatch.
+Clock face for [Fitbit Ionic](https://www.fitbit.com/ionic) - Fitness tracker and smartwatch.
 
 **For those of us who need spectacles for reading.**
 
@@ -39,6 +39,28 @@ And has **everything you need**, it even has **heart rate zone control** which i
     * Your heart rate is 70 to 84% of maximum, is the medium-to-high intensity exercise zone. In this zone, you're pushing yourself but not straining. For most people, this is the exercise zone to target.
   * Peak - red
     * Your heart rate is greater than 85% of maximum, is the high-intensity exercise zone. The peak zone is for short intense sessions that improve performance and speed.
+* In case you have chosen custom heart rate zones, the colors are:
+  * Below custom zone: grey
+  * In custom zone: green
+  * Above custom zone: red
+  * Unfortunately Fitbit Apple Phone app has currently some bugs in custom heart rate zone settings, better use Fitbit web interface. 
+
+**Heart Rate Control**
+* Heart rate control alarms you with vibration when your heart rate is out of zone you requested. This way you can ensure optimal workout in the heart rate zone you want.
+* This clock face has a quick and easy setting for heart rate control:
+  * Tap the heart rate indicator to switch between target heart rate zones. Colored border around the heart rate indicator shows the heart rate zones you have now set as target.
+  * If you are using automatic Fitbit heart rate zones, then the border colors are:
+    * No border: target zone is not set
+    * Green: fat burn target zone
+    * Yellow: cardio target zone
+    * Red: peak target zone
+  * If you are using custom heart rate zones, the border colors are:
+    * No border: target zone is not set
+    * Blue: custom target zone
+  * You can change the target zone anytime: quickly change the setting for warm-up, excercise and cool-down just by tapping the heart rate indicator
+* If your heart rate is lower than your target zone, the Ionic watch will vibrate five (5) times quickly.
+* If your heart rate is higher than your target zone, the Ionic watch will vibrate three (3) times slowly.
+* If your heart rate is very low, i.e. you are not moment at all, then the Ionic watch will not vibrate, as this indicates you are doing something else. 
 
 **Battery level**
 * Battery level is indicated as % of full charge. 
