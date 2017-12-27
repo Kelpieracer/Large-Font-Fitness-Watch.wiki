@@ -22,7 +22,7 @@ And has **everything you need**, it even has **heart rate zone control** which i
 
 **Activity**
 1. Steps
-2. Calories
+2. Calories - extra calories from any activity on top of your [BMR](https://help.fitbit.com/articles/en_US/Help_article/1381)
 3. Distance
 4. Duration
 * Change the displayed activity by touching it
@@ -43,7 +43,7 @@ And has **everything you need**, it even has **heart rate zone control** which i
     * Your heart rate is greater than 85% of maximum, is the high-intensity exercise zone. The peak zone is for short intense sessions that improve performance and speed.
 * In case you have chosen custom heart rate zones, the colors are:
   * Below custom zone: grey
-  * In custom zone: green
+  * In custom zone: blue
   * Above custom zone: red
   * Unfortunately Fitbit Apple Phone app has currently some bugs in custom heart rate zone settings, better use Fitbit web interface. 
 
@@ -52,13 +52,13 @@ And has **everything you need**, it even has **heart rate zone control** which i
 * This clock face has a quick and easy setting for heart rate control:
   * Tap the heart rate indicator to switch between target heart rate zones. Colored border around the heart rate indicator shows the heart rate zones you have now set as target.
   * If you are using automatic Fitbit heart rate zones, then the border colors are:
-    * No border: target zone is not set
-    * Green: fat burn target zone
-    * Yellow: cardio target zone
-    * Red: peak target zone
+    * No border: target zone is not set, heart rate control is OFF
+    * Green: fat burn target zone and heart rate control is ON
+    * Yellow: cardio target zone and heart rate control is ON
+    * Red: peak target zone and heart rate control is ON
   * If you are using custom heart rate zones, the border colors are:
-    * No border: target zone is not set
-    * Blue: custom target zone
+    * No border: target zone is not set, heart rate control is OFF
+    * Blue: custom target zone set and heart rate control is ON
   * You can change the target zone anytime: quickly change the setting for warm-up, excercise and cool-down just by tapping the heart rate indicator
 * If your heart rate is lower than your target zone, the Ionic watch will vibrate five (5) times quickly.
 * If your heart rate is higher than your target zone, the Ionic watch will vibrate three (3) times slowly.
