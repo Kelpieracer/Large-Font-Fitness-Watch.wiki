@@ -96,3 +96,6 @@ _Peak heart rate zone is indicated by red border around the heart rate indicator
 
 _Custom heart rate zone is indicated by blue border around the heart rate indicator_
 
+<img src="https://github.com/Kelpieracer/HalfBlindButStillWalking/blob/master/HalfBlindButStillWalking-screenshot%20(4).png?raw=true" alt="" height="120">
+
+_Miles/km preference and 12h/24h clocks are supported.
